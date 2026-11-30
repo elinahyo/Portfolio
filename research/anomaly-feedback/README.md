@@ -1,11 +1,13 @@
 # 「이상현상」 플레이어 피드백과 제작자의 자기평가
 
 **국문 가제** · 플레이어 피드백을 접한 게임 제작 학생의 자기평가 재해석 — AI 활용 캡스톤 게임 「이상현상」 사례  
-**영문 가제** · How Student Game Creators Reinterpret Their Self-Evaluations After Player Feedback: A Case Study of an AI-Assisted Capstone Game
+**영문 심사용 가제** · How Student Game Designers Reassess Their Work After Player Feedback in an AI-Assisted Capstone
 
 2026년 11월 30일 기준 연구 준비 기록. 4학년 제작자가 자신의 작업을 처음에 어떤 이유로 평가했는지, 실제 플레이어의 반응을 접한 뒤 그 이유를 어떻게 유지·세분화·수정·유보하는지 살펴보는 질적 중심 단일 사례연구다. AI는 제작 맥락이며, 구체적인 활용 범위는 장면별로 확인한다.
 
-**연구자용 자료** · [두 설문 원본 바로가기](https://docs.google.com/document/d/1kn7a_uNh4iS_22KRJRd2zqw89K8G6yhi0DOhZU6wLWg) · [접근이 제한된 연구자료 폴더](https://drive.google.com/drive/folders/12pSBr_Y1DE0L46BjZpoOVayEmEGKEAKl)
+**원고 검토** · [논문 구성과 자료 판정 메모](review/manuscript-review.md) · [선행연구 7편과 인용 근거](review/literature-claims.md)
+
+영문 심사용 Word, 국문 구성·본문 초안, 설문 원본 목록은 연구자의 2027 개인 연구 폴더에 보관한다.
 
 ## 자료 목록
 
@@ -36,7 +38,7 @@
 
 ## 기록과 공개 범위
 
-이 저장소는 공개 포트폴리오다. 문항 구성, 빈 기록표, 분석 기준, 검토가 끝난 공개용 집계 요약을 모은다. 실제 응답 파일, 개별 코딩표, 참여자 연결표, 개인을 짐작할 수 있는 역할·발언 조합, 설문 관리 링크는 접근이 제한된 연구 공간에서 보관한다. 두 응답자용 링크는 상단의 연구자용 원본 목록에서 열 수 있다. 원본 목록과 연구자료 폴더는 소유자만 접근할 수 있도록 설정했다.
+이 저장소는 공개 포트폴리오다. 문항 구성, 빈 기록표, 분석 기준, 검토가 끝난 공개용 집계 요약을 모은다. 실제 응답 파일, 개별 코딩표, 참여자 연결표, 개인을 짐작할 수 있는 역할·발언 조합, 설문 관리 링크는 접근이 제한된 연구 공간에서 보관한다. 두 응답자용 링크는 연구자의 2027 개인 연구 폴더 안에서 ‘이상현상 연구 설문 원본 목록’을 열어 확인한다.
 
 두 CSV는 열 제목만 있는 양식이다. 내려받은 사본을 제한된 공간에서 작성한다. 분석 근거가 없는 칸에는 ‘미확인’ 또는 ‘해당 없음’과 이유를 남긴다. 초안의 예시는 실제 연구결과와 구분해 표시한다.
 
