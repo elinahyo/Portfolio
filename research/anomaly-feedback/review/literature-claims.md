@@ -1,6 +1,6 @@
 # 「이상현상」 원고의 선행연구와 인용 범위
 
-2026년 11월 30일 초안 기준. 아래 표는 이 연구의 관찰자료와 구별되는 출판 선행연구를 정리한 것이다. 숫자가 필요한 경우 연구 대상과 단위를 원문에서 먼저 확인한다. 원고 참고문헌에는 실제로 인용한 문헌만 싣는다.
+2026년 11월 30일 개정 초안 기준. 논증에 사용하는 9편의 연구와 별도로 읽을 산업 실무 문헌을 구분한다. 아래 표는 이 연구의 관찰자료와 구별되는 출판 선행연구를 정리한 것이다. 숫자가 필요한 경우 연구 대상과 단위를 원문에서 먼저 확인한다. 원고 참고문헌에는 실제로 인용한 문헌만 싣는다.
 
 | 자료와 유형 | 원문에서 확인한 내용 | 본 연구의 적용 범위 |
 | --- | --- | --- |
@@ -10,14 +10,24 @@
 | Følstad & Knutsen (2010), 학생 디자이너 사례연구 | 네 개의 산업 연계 석사 디자인 프로젝트에서 사용자 온라인 피드백이 기존 개념의 확인과 수정 등으로 다양하게 활용되었다. | 설계 결정을 피드백의 맥락과 함께 읽는 근거다. 선행연구는 평정 및 서술을 모두 수집했고, 본 연구의 B는 평정만 수집한다. |
 | Guzdial et al. (2019), AI 레벨 편집 도구 사용자 연구 | Morai Maker를 사용한 두 혼합방법 연구에서 레벨 디자이너마다 원하는 AI의 역할과 상호작용이 달랐다. | AI 제안과 학생의 채택·수정·배제를 구분하는 근거다. 본 사례의 AI 사용 도구, 생성 대상, 성취도를 특정하는 자료로 쓸 수 없다. |
 | Gale et al. (2013), 연구방법 | 사례별·코드별 행렬을 활용하여 요약과 원자료의 맥락을 연결하는 절차와 유용성을 설명했다. | 판단 사례표의 정리 원리를 참조한다. 이 문헌이 ‘유지·세분화·수정·유보’를 제시했다거나 본 연구가 방법 전체를 그대로 적용했다는 뜻은 아니다. |
-| Denisova et al. (2024), 개발자 인터뷰 | 인디 게임 종사자 13인의 인터뷰에서 적절한 참여자 확보와 플레이테스트 데이터 처리의 어려움을 다루었다. | 영문본에서 산업의 플레이테스트 실무 맥락을 설명하는 데 인용했다. 교과목에서 동일한 문제를 학생들이 실제로 경험했다는 근거는 별도로 필요하다. |
+| Nicol (2021), 개념 연구 | 학습자가 외부 참조 정보와 자신의 지식·역량을 대조하며 새로운 이해를 생성하는 내부 피드백을 설명한다. | 플레이어 평정, 학생이 대조한 기존 판단, 그 학생이 제시한 해석을 각각 밝힌다. 문항 분포가 내부 피드백의 내용을 직접 측정하지는 않는다. |
+| Wauck et al. (2017), 디자인 수업의 피드백 활용 | 팀이 동료 및 외부 군중의 서술형 의견을 평가하고 수정 기간 후 의견에 대한 반영·고려·무시 여부를 보고했다. | 의견 반영 여부가 평가 준거의 변화와 별개일 수 있음을 설명한다. 이 사례의 B는 평정만 수집한다. |
+| Hwang (2026), AI 협업 3D 창작교육 | 학생이 자신의 창작 의도에 비추어 AI 제안을 수용·거부·수정한 이유를 제작 과정에서 분석했다. | 제작 중의 선택과 완성 후 플레이어 평가를 읽은 시점의 자기 작업 재판단을 구별한다. 앞선 연구의 참여자·유형을 이 사례로 옮기지 않는다. |
 
-## 참고문헌과 확인 경로
+## 원고에 사용한 문헌과 확인 경로
 
 1. Carless, D., & Boud, D. (2018). The development of student feedback literacy: Enabling uptake of feedback. *Assessment & Evaluation in Higher Education, 43*(8), 1315–1325. [DOI](https://doi.org/10.1080/02602938.2018.1463354) · [저자 소속 대학](https://hub.hku.hk/handle/10722/261886)
-2. Denisova, A., Bromley, S., Mirza-Babaei, P., & Mekler, E. D. (2024). Towards democratisation of games user research: Exploring playtesting challenges of indie video game developers. *Proceedings of the ACM on Human-Computer Interaction, 8*(CHI PLAY), Article 343. [DOI](https://doi.org/10.1145/3677108) · [논문과 저자 공개본](https://pure.york.ac.uk/portal/en/publications/towards-democratisation-of-games-user-research-exploring-playtest/)
-3. Dishon, G., & Kafai, Y. B. (2020). Making more of games: Cultivating perspective-taking through game design. *Computers & Education, 148*, Article 103810. [DOI](https://doi.org/10.1016/j.compedu.2020.103810) · [출판사](https://www.sciencedirect.com/science/article/pii/S0360131520300129)
-4. Følstad, A., & Knutsen, J. (2010). Online user feedback in early phases of the design process: Lessons learnt from four design cases. *Advances in Human-Computer Interaction, 2010*, Article 956918. [DOI](https://doi.org/10.1155/2010/956918) · [출판사](https://onlinelibrary.wiley.com/doi/10.1155/2010/956918)
-5. Gale, N. K., Heath, G., Cameron, E., Rashid, S., & Redwood, S. (2013). Using the framework method for the analysis of qualitative data in multi-disciplinary health research. *BMC Medical Research Methodology, 13*, Article 117. [DOI](https://doi.org/10.1186/1471-2288-13-117) · [공개 원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC3848812/)
-6. Guzdial, M., Liao, N., Chen, J., Chen, S.-Y., Shah, S., Shah, V., Reno, J., Smith, G., & Riedl, M. O. (2019). Friend, collaborator, student, manager: How design of an AI-driven game level editor affects creators. In *Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems* (Paper 624, pp. 1–13). Association for Computing Machinery. [DOI](https://doi.org/10.1145/3290605.3300854) · [저자 공개본](https://arxiv.org/abs/1901.06417)
-7. Tai, J., Ajjawi, R., Boud, D., Dawson, P., & Panadero, E. (2018). Developing evaluative judgement: Enabling students to make decisions about the quality of work. *Higher Education, 76*(3), 467–481. [DOI](https://doi.org/10.1007/s10734-017-0220-3) · [저자 소속 대학](https://research.monash.edu/en/publications/developing-evaluative-judgement-enabling-students-to-make-decisio/)
+2. Dishon, G., & Kafai, Y. B. (2020). Making more of games: Cultivating perspective-taking through game design. *Computers & Education, 148*, Article 103810. [DOI](https://doi.org/10.1016/j.compedu.2020.103810) · [출판사](https://www.sciencedirect.com/science/article/pii/S0360131520300129)
+3. Følstad, A., & Knutsen, J. (2010). Online user feedback in early phases of the design process: Lessons learnt from four design cases. *Advances in Human-Computer Interaction, 2010*, Article 956918. [DOI](https://doi.org/10.1155/2010/956918) · [출판사](https://onlinelibrary.wiley.com/doi/10.1155/2010/956918)
+4. Gale, N. K., Heath, G., Cameron, E., Rashid, S., & Redwood, S. (2013). Using the framework method for the analysis of qualitative data in multi-disciplinary health research. *BMC Medical Research Methodology, 13*, Article 117. [DOI](https://doi.org/10.1186/1471-2288-13-117) · [공개 원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC3848812/)
+5. Guzdial, M., Liao, N., Chen, J., Chen, S.-Y., Shah, S., Shah, V., Reno, J., Smith, G., & Riedl, M. O. (2019). Friend, collaborator, student, manager: How design of an AI-driven game level editor affects creators. In *Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems* (Paper 624, pp. 1–13). Association for Computing Machinery. [DOI](https://doi.org/10.1145/3290605.3300854) · [저자 공개본](https://arxiv.org/abs/1901.06417)
+6. Hwang, H. H. (2026). A study on creative judgment literacy in AI-collaborative 3D creation classes: Focusing on the rationales for accepting, rejecting, and revising generative AI suggestions. *The Korean Society of Science & Art, 44*(4), 771–782. [DOI](https://doi.org/10.17548/ksaf.2026.09.30.771) · [KCI 서지와 저자 초록](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003385710)
+7. Nicol, D. (2021). The power of internal feedback: Exploiting natural comparison processes. *Assessment & Evaluation in Higher Education, 46*(5), 756–778. [DOI](https://doi.org/10.1080/02602938.2020.1823314) · [저자 소속 대학 원문](https://eprints.gla.ac.uk/220893/1/220893.pdf)
+8. Tai, J., Ajjawi, R., Boud, D., Dawson, P., & Panadero, E. (2018). Developing evaluative judgement: Enabling students to make decisions about the quality of work. *Higher Education, 76*(3), 467–481. [DOI](https://doi.org/10.1007/s10734-017-0220-3) · [저자 소속 대학](https://research.monash.edu/en/publications/developing-evaluative-judgement-enabling-students-to-make-decisio/)
+9. Wauck, H., Yen, Y.-C., Fu, W.-T., Gerber, E., Dow, S. P., & Bailey, B. P. (2017). From in the class or in the wild? Peers provide better design feedback than external crowds. In *Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems* (pp. 5580–5591). Association for Computing Machinery. [DOI](https://doi.org/10.1145/3025453.3025477) · [저자 공개본](https://www.sift.net/sites/default/files/publications/wauck_chi2017.pdf)
+
+## 추가 배경 문헌
+
+인디 개발자가 플레이테스트에서 겪는 모집 및 자료 해석 문제를 다룬 연구다. 개정 원고의 핵심 인용 9편과 별도로, 산업 실무 맥락을 확인할 때 참고한다.
+
+Denisova, A., Bromley, S., Mirza-Babaei, P., & Mekler, E. D. (2024). Towards democratisation of games user research: Exploring playtesting challenges of indie video game developers. *Proceedings of the ACM on Human-Computer Interaction, 8*(CHI PLAY), Article 343. [DOI](https://doi.org/10.1145/3677108) · [논문과 저자 공개본](https://pure.york.ac.uk/portal/en/publications/towards-democratisation-of-games-user-research-exploring-playtest/)
