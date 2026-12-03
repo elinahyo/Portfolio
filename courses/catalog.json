@@ -41,6 +41,20 @@
       "indexPath": "courses/by-course/xr-content-studio/README.md"
     },
     {
+      "id": "3d-creative-design-1",
+      "name": "3D 크리에이티브 디자인 1",
+      "defaultSemester": 1,
+      "description": "2027학년도 1학기 운영 예정 교과. 세부 수업 소개는 확인 후 등록합니다.",
+      "indexPath": "courses/by-course/3d-creative-design-1/README.md"
+    },
+    {
+      "id": "ai-narrative-design",
+      "name": "AI 내러티브 설계",
+      "defaultSemester": 1,
+      "description": "2027학년도 1학기 운영 예정 교과. 세부 수업 소개는 확인 후 등록합니다.",
+      "indexPath": "courses/by-course/ai-narrative-design/README.md"
+    },
+    {
       "id": "capstone",
       "name": "캡스톤디자인",
       "defaultSemester": 2,
@@ -69,6 +83,28 @@
       "status": "planned",
       "path": "courses/2027/semester-1/xr-content-studio/README.md",
       "worksPath": "courses/2027/semester-1/xr-content-studio/works/README.md",
+      "groups": []
+    },
+    {
+      "id": "2027-1-3d-creative-design-1",
+      "courseId": "3d-creative-design-1",
+      "academicYear": 2027,
+      "semester": 1,
+      "courseName": "3D 크리에이티브 디자인 1",
+      "status": "planned",
+      "path": "courses/2027/semester-1/3d-creative-design-1/README.md",
+      "worksPath": "courses/2027/semester-1/3d-creative-design-1/works/README.md",
+      "groups": []
+    },
+    {
+      "id": "2027-1-ai-narrative-design",
+      "courseId": "ai-narrative-design",
+      "academicYear": 2027,
+      "semester": 1,
+      "courseName": "AI 내러티브 설계",
+      "status": "planned",
+      "path": "courses/2027/semester-1/ai-narrative-design/README.md",
+      "worksPath": "courses/2027/semester-1/ai-narrative-design/works/README.md",
       "groups": []
     },
     {

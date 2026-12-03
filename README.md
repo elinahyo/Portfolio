@@ -7,7 +7,7 @@
 
 - [수업 포트폴리오 전체 보기](courses/README.md)
 - [2027학년도](courses/2027/README.md) · [1학기](courses/2027/semester-1/README.md) · [2학기](courses/2027/semester-2/README.md)
-- 교과목별 연도 보기: [창업실습](courses/by-course/startup-practice/README.md) · [XR 콘텐츠 스튜디오](courses/by-course/xr-content-studio/README.md) · [캡스톤디자인](courses/by-course/capstone/README.md)
+- 교과목별 연도 보기: [창업실습](courses/by-course/startup-practice/README.md) · [XR 콘텐츠 스튜디오](courses/by-course/xr-content-studio/README.md) · [3D 크리에이티브 디자인 1](courses/by-course/3d-creative-design-1/README.md) · [AI 내러티브 설계](courses/by-course/ai-narrative-design/README.md) · [캡스톤디자인](courses/by-course/capstone/README.md)
 
 교과목 정보는 교과 개편 시 갱신하고, 학생·팀 편성과 작품은 연도·학기별로 관리합니다. 2027학년도 교과는 운영 예정이며, 학생 결과물은 등록되는 순서대로 연결합니다.
 
