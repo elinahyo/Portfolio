@@ -14,7 +14,7 @@
 
 | 연도 | 1학기 | 2학기 | 등록 상태 |
 |---|---|---|---|
-| [2027학년도](2027/README.md) | [창업실습 · XR 콘텐츠 스튜디오 · 3D 크리에이티브 디자인 1 · AI 내러티브 설계](2027/semester-1/README.md) | [캡스톤디자인](2027/semester-2/README.md) | 운영 예정 · 결과물 미등록 |
+| [2027학년도](2027/README.md) | [창업실습 · XR 콘텐츠 스튜디오 · 3D 크리에이티브 디자인 1 · AI 내러티브 설계](2027/semester-1/README.md) | [AI 비주얼 프리프로덕션 · 3D 크리에이티브 디자인 2 · 캡스톤디자인](2027/semester-2/README.md) | 운영 예정 · 결과물 미등록 |
 
 현재 목록에는 확인된 2027학년도 개설 계획을 등록했습니다. 다른 연도는 자료와 편성이 확인되면 추가하며, 등록 시점과 관계없이 최신 학년도가 위에 오도록 정렬합니다.
 
@@ -28,6 +28,8 @@
 | XR 콘텐츠 스튜디오 | 1학기 | [보기](by-course/xr-content-studio/README.md) |
 | 3D 크리에이티브 디자인 1 | 1학기 | [보기](by-course/3d-creative-design-1/README.md) |
 | AI 내러티브 설계 | 1학기 | [보기](by-course/ai-narrative-design/README.md) |
+| AI 비주얼 프리프로덕션 | 2학기 | [보기](by-course/ai-visual-preproduction/README.md) |
+| 3D 크리에이티브 디자인 2 | 2학기 | [보기](by-course/3d-creative-design-2/README.md) |
 | 캡스톤디자인 | 2학기 | [보기](by-course/capstone/README.md) |
 
 ## 기록 원칙

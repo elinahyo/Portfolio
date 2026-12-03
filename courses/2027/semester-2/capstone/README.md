@@ -10,9 +10,17 @@
 |---|---|
 | 학년도 | 2027 |
 | 학기 | 2학기 |
+| 대상 학년 | 4학년 |
 | 교과목 | 캡스톤디자인 |
+| 주요 제작 활동 | 학생 작품 제작 활동 |
 | 운영 상태 | 예정 |
 | 학생 결과물 | 미등록 |
+
+## 수업자료 취합
+
+[캡스톤디자인 자료 폴더 — Google Drive](https://drive.google.com/drive/folders/1Mfe9gP2Y4p5ZPCjSwyrlHK_ZaCrpzRjh)
+
+[2027학년도 2학기 전체 취합 폴더](https://drive.google.com/drive/folders/1qZlcbKw09GAlx-sS0nWK6FStCR-6JtrL)
 
 ## 학생 결과물
 

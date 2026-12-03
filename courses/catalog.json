@@ -35,6 +35,12 @@
       "semester": 1,
       "name": "2027학년도 1학기 배정교과 취합",
       "url": "https://drive.google.com/drive/folders/1qZw4bvqNR6_xJkDiLMtyxMMY2aY5xfum?usp=sharing"
+    },
+    {
+      "academicYear": 2027,
+      "semester": 2,
+      "name": "2027학년도 2학기 배정교과 취합",
+      "url": "https://drive.google.com/drive/folders/1qZlcbKw09GAlx-sS0nWK6FStCR-6JtrL"
     }
   ],
   "courses": [
@@ -49,22 +55,36 @@
       "id": "xr-content-studio",
       "name": "XR 콘텐츠 스튜디오",
       "defaultSemester": 1,
-      "description": "캐릭터 애니메이션과 방탈출 게임을 제작하는 교과. 이 교과의 결과물은 캡스톤디자인 결과물과 구분하여 기록한다.",
+      "description": "캐릭터 애니메이션을 학습하고 3D 방탈출 게임을 제작하는 교과. 이 교과의 결과물은 캡스톤디자인 결과물로 제출하지 않으며 별도로 기록한다.",
       "indexPath": "courses/by-course/xr-content-studio/README.md"
     },
     {
       "id": "3d-creative-design-1",
       "name": "3D 크리에이티브 디자인 1",
       "defaultSemester": 1,
-      "description": "2027학년도 1학기 운영 예정 교과. 세부 수업 소개는 확인 후 등록합니다.",
+      "description": "테마가 있는 3D 공간을 디자인하고 제작하는 교과.",
       "indexPath": "courses/by-course/3d-creative-design-1/README.md"
     },
     {
       "id": "ai-narrative-design",
       "name": "AI 내러티브 설계",
       "defaultSemester": 1,
-      "description": "2027학년도 1학기 운영 예정 교과. 세부 수업 소개는 확인 후 등록합니다.",
+      "description": "비주얼 노벨 게임을 제작하는 교과.",
       "indexPath": "courses/by-course/ai-narrative-design/README.md"
+    },
+    {
+      "id": "ai-visual-preproduction",
+      "name": "AI 비주얼 프리프로덕션",
+      "defaultSemester": 2,
+      "description": "2D 캐주얼 게임을 제작하는 교과.",
+      "indexPath": "courses/by-course/ai-visual-preproduction/README.md"
+    },
+    {
+      "id": "3d-creative-design-2",
+      "name": "3D 크리에이티브 디자인 2",
+      "defaultSemester": 2,
+      "description": "3D 캐릭터를 디자인하고 애니메이션 작품을 제작하는 교과.",
+      "indexPath": "courses/by-course/3d-creative-design-2/README.md"
     },
     {
       "id": "capstone",
@@ -88,7 +108,9 @@
       "sourceFolder": {
         "name": "4학년_창업실습",
         "url": "https://drive.google.com/drive/folders/1NFagnDD_W9No8kqEL3xZbTMehM3rztvx"
-      }
+      },
+      "yearLevel": 4,
+      "productionActivity": "캡스톤 사전 제작 및 외부 성과 활동"
     },
     {
       "id": "2027-1-xr-content-studio",
@@ -103,7 +125,9 @@
       "sourceFolder": {
         "name": "4학년_XR콘텐츠스튜디오",
         "url": "https://drive.google.com/drive/folders/1E07zDPahN55hlOBUunqTeqVQkzVbNGor"
-      }
+      },
+      "yearLevel": 4,
+      "productionActivity": "3D 방탈출 게임 제작"
     },
     {
       "id": "2027-1-3d-creative-design-1",
@@ -116,9 +140,11 @@
       "worksPath": "courses/2027/semester-1/3d-creative-design-1/works/README.md",
       "groups": [],
       "sourceFolder": {
-        "name": "3학년_3D크리에이티브디자인I",
+        "name": "3학년_3D크리에이티브디자인1",
         "url": "https://drive.google.com/drive/folders/1JHzRAimQpD1_TRgPXHX54s5wnaaTWalT"
-      }
+      },
+      "yearLevel": 3,
+      "productionActivity": "테마가 있는 3D 공간 디자인"
     },
     {
       "id": "2027-1-ai-narrative-design",
@@ -131,8 +157,44 @@
       "worksPath": "courses/2027/semester-1/ai-narrative-design/works/README.md",
       "groups": [],
       "sourceFolder": {
-        "name": "2학년_AI네러티브설계",
+        "name": "2학년_AI내러티브설계",
         "url": "https://drive.google.com/drive/folders/1jcmpUIYWQjR-EyAI49Ace08Y30gkmhuW"
+      },
+      "yearLevel": 2,
+      "productionActivity": "비주얼 노벨 게임 제작"
+    },
+    {
+      "id": "2027-2-ai-visual-preproduction",
+      "courseId": "ai-visual-preproduction",
+      "academicYear": 2027,
+      "semester": 2,
+      "courseName": "AI 비주얼 프리프로덕션",
+      "status": "planned",
+      "path": "courses/2027/semester-2/ai-visual-preproduction/README.md",
+      "worksPath": "courses/2027/semester-2/ai-visual-preproduction/works/README.md",
+      "groups": [],
+      "yearLevel": 2,
+      "productionActivity": "2D 캐주얼 게임 제작",
+      "sourceFolder": {
+        "name": "2학년_AI비주얼프리프로덕션",
+        "url": "https://drive.google.com/drive/folders/1oEA2saHRktHuEyAnm6AFvNzKIa3ui4kk"
+      }
+    },
+    {
+      "id": "2027-2-3d-creative-design-2",
+      "courseId": "3d-creative-design-2",
+      "academicYear": 2027,
+      "semester": 2,
+      "courseName": "3D 크리에이티브 디자인 2",
+      "status": "planned",
+      "path": "courses/2027/semester-2/3d-creative-design-2/README.md",
+      "worksPath": "courses/2027/semester-2/3d-creative-design-2/works/README.md",
+      "groups": [],
+      "yearLevel": 3,
+      "productionActivity": "3D 캐릭터 디자인 및 애니메이션 제작",
+      "sourceFolder": {
+        "name": "3학년_3D크리에이티브디자인2",
+        "url": "https://drive.google.com/drive/folders/1RUXNDG0ZZtM8VnXQzIM34Lu78blyKSne"
       }
     },
     {
@@ -144,7 +206,13 @@
       "status": "planned",
       "path": "courses/2027/semester-2/capstone/README.md",
       "worksPath": "courses/2027/semester-2/capstone/works/README.md",
-      "groups": []
+      "groups": [],
+      "yearLevel": 4,
+      "productionActivity": "학생 작품 제작 활동",
+      "sourceFolder": {
+        "name": "4학년_캡스톤디자인",
+        "url": "https://drive.google.com/drive/folders/1Mfe9gP2Y4p5ZPCjSwyrlHK_ZaCrpzRjh"
+      }
     }
   ],
   "works": []

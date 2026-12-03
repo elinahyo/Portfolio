@@ -49,12 +49,14 @@ const offerings = [...catalog.offerings].sort(
 |---|---|---|
 | 학기별 취합 폴더 | `semesterCollections[].academicYear`, `semester`, `name`, `url` | 특정 연도·학기의 배정교과 자료 취합 위치 |
 | 교과목 | `courses[].id`, `name`, `defaultSemester`, `description`, `indexPath` | 여러 연도에 공통으로 쓰는 교과목 정보 |
-| 개설 기록 | `offerings[].id`, `courseId`, `academicYear`, `semester`, `courseName`, `status`, `path`, `worksPath`, `groups`, `sourceFolder` | 특정 연도·학기에 실제로 개설·운영하는 교과목 |
+| 개설 기록 | `offerings[].id`, `courseId`, `academicYear`, `semester`, `courseName`, `yearLevel`, `productionActivity`, `status`, `path`, `worksPath`, `groups`, `sourceFolder` | 특정 연도·학기에 실제로 개설·운영하는 교과목 |
 | 작품 | `works[].id`, `offeringId`, `title`, `creatorType`, `groupId`, `contributors`, `summary`, `path`, `thumbnailUrl`, `links` | 한 개설 기록에 속한 학생 결과물 |
 
 `semesterCollections`는 선택 항목이며, 같은 `academicYear`와 `semester` 조합은 한 번만 등록합니다. `name`은 화면에 표시할 이름이고 `url`은 취합 폴더 링크입니다. 앱은 선택한 연도·학기에 맞는 항목을 찾아 학기 화면에 표시합니다. 폴더의 교과 구성과 자료가 바뀌면 확인한 내용을 바탕으로 개설 기록과 결과물 목록을 갱신합니다.
 
 `offerings[].sourceFolder`는 해당 개설 기록의 교과별 자료 폴더를 연결하는 선택 항목입니다. `{ "name": "원본 폴더명", "url": "폴더 링크" }` 형식으로 기록하고, 전체 취합 폴더는 `semesterCollections`에서 찾습니다. 자료 폴더 연결은 학생 작품의 등록 상태와 별도로 관리합니다.
+
+`offerings[].yearLevel`은 해당 학기의 대상 학년을 나타내는 정수이며, `productionActivity`는 주요 제작 활동을 적는 선택 필드입니다. 둘 다 개설 기록에 저장하여 해당 연도·학기의 정보를 보존합니다. 제작 활동은 계획된 수업 내용이며, 학생 작품이 이미 완성되었다는 뜻은 아닙니다. 확인되지 않은 값은 추정해 채우지 않습니다.
 
 작품의 필수 연결 정보는 `id`, `offeringId`, `title`, `creatorType`, `path`입니다. `creatorType`은 `individual` 또는 `team`을 사용합니다. `groupId`는 팀 작품에 필요할 때 기록하며, 소속 개설 기록의 `groups` 안에서 찾습니다.
 
@@ -84,4 +86,6 @@ GitHub 목차와 앱의 목록을 바꿀 때는 `catalog.json`과 관련 README�
 
 ## 5. 현재 등록 상태
 
-2027학년도 1학기 창업실습·XR 콘텐츠 스튜디오·3D 크리에이티브 디자인 1·AI 내러티브 설계와 2학기 캡스톤디자인을 `planned` 상태로 등록했습니다. 현재 `works`는 빈 배열이며, 실제 결과물이 등록되면 해당 학기 목록에 연결합니다.
+2027학년도 1학기는 창업실습·XR 콘텐츠 스튜디오·3D 크리에이티브 디자인 1·AI 내러티브 설계의 **4개 교과목**, 2학기는 AI 비주얼 프리프로덕션·3D 크리에이티브 디자인 2·캡스톤디자인의 **3개 교과목**을 `planned` 상태로 등록했습니다.
+
+두 학기의 전체 취합 폴더와 7개 교과목의 Drive 자료 폴더를 연결했으며, 개설 기록에 대상 학년과 주요 제작 활동을 기록했습니다. 현재 `works`는 빈 배열이며, 실제 결과물이 등록되면 해당 학기 목록에 연결합니다.
