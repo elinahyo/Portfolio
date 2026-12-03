@@ -12,6 +12,10 @@
     "semester",
     "work"
   ],
+  "navigationSort": {
+    "academicYear": "desc",
+    "semester": "asc"
+  },
   "academicYears": [
     2027
   ],
@@ -23,6 +27,14 @@
     {
       "id": 2,
       "name": "2학기"
+    }
+  ],
+  "semesterCollections": [
+    {
+      "academicYear": 2027,
+      "semester": 1,
+      "name": "2027학년도 1학기 배정교과 취합",
+      "url": "https://drive.google.com/drive/folders/1qZw4bvqNR6_xJkDiLMtyxMMY2aY5xfum?usp=sharing"
     }
   ],
   "courses": [
@@ -72,7 +84,11 @@
       "status": "planned",
       "path": "courses/2027/semester-1/startup-practice/README.md",
       "worksPath": "courses/2027/semester-1/startup-practice/works/README.md",
-      "groups": []
+      "groups": [],
+      "sourceFolder": {
+        "name": "4학년_창업실습",
+        "url": "https://drive.google.com/drive/folders/1NFagnDD_W9No8kqEL3xZbTMehM3rztvx"
+      }
     },
     {
       "id": "2027-1-xr-content-studio",
@@ -83,7 +99,11 @@
       "status": "planned",
       "path": "courses/2027/semester-1/xr-content-studio/README.md",
       "worksPath": "courses/2027/semester-1/xr-content-studio/works/README.md",
-      "groups": []
+      "groups": [],
+      "sourceFolder": {
+        "name": "4학년_XR콘텐츠스튜디오",
+        "url": "https://drive.google.com/drive/folders/1E07zDPahN55hlOBUunqTeqVQkzVbNGor"
+      }
     },
     {
       "id": "2027-1-3d-creative-design-1",
@@ -94,7 +114,11 @@
       "status": "planned",
       "path": "courses/2027/semester-1/3d-creative-design-1/README.md",
       "worksPath": "courses/2027/semester-1/3d-creative-design-1/works/README.md",
-      "groups": []
+      "groups": [],
+      "sourceFolder": {
+        "name": "3학년_3D크리에이티브디자인I",
+        "url": "https://drive.google.com/drive/folders/1JHzRAimQpD1_TRgPXHX54s5wnaaTWalT"
+      }
     },
     {
       "id": "2027-1-ai-narrative-design",
@@ -105,7 +129,11 @@
       "status": "planned",
       "path": "courses/2027/semester-1/ai-narrative-design/README.md",
       "worksPath": "courses/2027/semester-1/ai-narrative-design/works/README.md",
-      "groups": []
+      "groups": [],
+      "sourceFolder": {
+        "name": "2학년_AI네러티브설계",
+        "url": "https://drive.google.com/drive/folders/1jcmpUIYWQjR-EyAI49Ace08Y30gkmhuW"
+      }
     },
     {
       "id": "2027-2-capstone",

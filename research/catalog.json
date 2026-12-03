@@ -4,6 +4,10 @@
     "publicationYear",
     "publication"
   ],
+  "navigationSort": {
+    "publicationYear": "desc",
+    "planningYear": "desc"
+  },
   "years": [
     {
       "publicationYear": 2026,

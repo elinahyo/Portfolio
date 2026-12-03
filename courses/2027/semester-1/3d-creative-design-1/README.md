@@ -14,6 +14,12 @@
 | 운영 상태 | 예정 |
 | 학생 결과물 | 미등록 |
 
+## 수업자료 취합
+
+[3D 크리에이티브 디자인 1 자료 폴더 — Google Drive](https://drive.google.com/drive/folders/1JHzRAimQpD1_TRgPXHX54s5wnaaTWalT)
+
+[2027학년도 1학기 전체 취합 폴더](https://drive.google.com/drive/folders/1qZw4bvqNR6_xJkDiLMtyxMMY2aY5xfum?usp=sharing)
+
 ## 학생 결과물
 
 [2027학년도 1학기 결과물 보기](works/README.md)
