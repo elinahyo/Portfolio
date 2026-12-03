@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "primaryNavigation": [
+    "academicYear",
+    "semester",
+    "course",
+    "work"
+  ],
+  "secondaryNavigation": [
+    "course",
+    "academicYear",
+    "semester",
+    "work"
+  ],
+  "academicYears": [
+    2027
+  ],
+  "semesters": [
+    {
+      "id": 1,
+      "name": "1학기"
+    },
+    {
+      "id": 2,
+      "name": "2학기"
+    }
+  ],
+  "courses": [
+    {
+      "id": "startup-practice",
+      "name": "창업실습",
+      "defaultSemester": 1,
+      "description": "동계방학 중 합의한 계획에 따라 실제 결과물을 제작하고 외부 참여 경험을 축적하는 캡스톤 사전 제작 교과.",
+      "indexPath": "courses/by-course/startup-practice/README.md"
+    },
+    {
+      "id": "xr-content-studio",
+      "name": "XR 콘텐츠 스튜디오",
+      "defaultSemester": 1,
+      "description": "캐릭터 애니메이션과 방탈출 게임을 제작하는 교과. 이 교과의 결과물은 캡스톤디자인 결과물과 구분하여 기록한다.",
+      "indexPath": "courses/by-course/xr-content-studio/README.md"
+    },
+    {
+      "id": "capstone",
+      "name": "캡스톤디자인",
+      "defaultSemester": 2,
+      "description": "학생들이 합의한 별도 주제의 게임·콘텐츠를 기획하고 제작하는 교과. 해당 연도의 팀·학생 편성에 따라 결과물을 구성한다.",
+      "indexPath": "courses/by-course/capstone/README.md"
+    }
+  ],
+  "offerings": [
+    {
+      "id": "2027-1-startup-practice",
+      "courseId": "startup-practice",
+      "academicYear": 2027,
+      "semester": 1,
+      "courseName": "창업실습",
+      "status": "planned",
+      "path": "courses/2027/semester-1/startup-practice/README.md",
+      "worksPath": "courses/2027/semester-1/startup-practice/works/README.md",
+      "groups": []
+    },
+    {
+      "id": "2027-1-xr-content-studio",
+      "courseId": "xr-content-studio",
+      "academicYear": 2027,
+      "semester": 1,
+      "courseName": "XR 콘텐츠 스튜디오",
+      "status": "planned",
+      "path": "courses/2027/semester-1/xr-content-studio/README.md",
+      "worksPath": "courses/2027/semester-1/xr-content-studio/works/README.md",
+      "groups": []
+    },
+    {
+      "id": "2027-2-capstone",
+      "courseId": "capstone",
+      "academicYear": 2027,
+      "semester": 2,
+      "courseName": "캡스톤디자인",
+      "status": "planned",
+      "path": "courses/2027/semester-2/capstone/README.md",
+      "worksPath": "courses/2027/semester-2/capstone/works/README.md",
+      "groups": []
+    }
+  ],
+  "works": []
+}

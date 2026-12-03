@@ -1,6 +1,16 @@
 # Portfolio
 수업 및 프로젝트, 연구 포트폴리오
 
+## 수업 포트폴리오
+
+**수업 포트폴리오 → 연도 → 학기 → 교과목 → 학생 결과물 → 작품 상세** 순서로 탐색합니다.
+
+- [수업 포트폴리오 전체 보기](courses/README.md)
+- [2027학년도](courses/2027/README.md) · [1학기](courses/2027/semester-1/README.md) · [2학기](courses/2027/semester-2/README.md)
+- 교과목별 연도 보기: [창업실습](courses/by-course/startup-practice/README.md) · [XR 콘텐츠 스튜디오](courses/by-course/xr-content-studio/README.md) · [캡스톤디자인](courses/by-course/capstone/README.md)
+
+교과목 정보는 교과 개편 시 갱신하고, 학생·팀 편성과 작품은 연도·학기별로 관리합니다. 2027학년도 교과는 운영 예정이며, 학생 결과물은 등록되는 순서대로 연결합니다.
+
 ## 연구 프로젝트
 
 - [AI 활용 캡스톤 게임 「이상현상」](research/anomaly-feedback/) · 플레이어 피드백을 접한 제작자의 자기평가를 연구한다. 설문 문항, 분석 기록표와 『디자인학연구』 특집호 투고 자료를 모았다.
