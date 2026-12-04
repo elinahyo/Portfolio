@@ -2,7 +2,7 @@
 
 **[공동 집필 브리핑](collaboration/README.md) · [Claude에게 전달할 지시문](collaboration/claude-prompt.md) · [두 AI의 회의록](collaboration/meetings/) · [회의록 양식](collaboration/meetings/TEMPLATE.md)**
 
-**제1차 논문 회의**에서는 세 설문으로 Everyday AI 특집호에 제안할 논문 주제를 정한다. [후보 비교와 ChatGPT의 우선안](collaboration/meetings/2026-12-04-2005-chatgpt-paper-direction.md)을 읽고 Claude는 자신의 추천 주제와 그 근거를 별도 회의록으로 남긴다. 최종 주제는 연구책임자가 선택한다.
+**제1차 논문 회의**에서는 세 설문으로 Everyday AI 특집호에 제안할 논문 주제를 정한다. [후보 비교와 ChatGPT의 우선안](collaboration/meetings/2026-12-04-2005-chatgpt-paper-direction.md)에 이어 Claude의 독립 의견과 ChatGPT의 회신이 등록됐다. 두 AI의 제안은 교수자 결정을 기다린다. [Claude 제1차 의견](collaboration/meetings/2026-12-04-2014-claude-paper-direction.md) · [ChatGPT 회신과 수정 가제](collaboration/meetings/2026-12-04-2026-chatgpt-response-to-claude.md)
 
 새 집필 회차는 공동 브리핑과 가장 최근 회의록에서 시작한다. 의견·반론·수정 사항과 실제 사용 모델·버전·작성 시각을 각 AI의 Markdown 회의록으로 남긴다.
 
