@@ -1,5 +1,7 @@
 # 『디자인학연구』 Everyday AI 특집호 투고 준비
 
+> **2026년 12월 4일 기준.** 현재 집필은 국문에 한정한다. 아래 기존 원고 이력과 구분해 [공동 브리핑](collaboration/README.md)에서 1월 특집호 일정, 원고 지침, 문헌 검증 책임과 협업 절차를 확인한다.
+
 **목표** · 한국디자인학회가 발행하는 『디자인학연구』(Archives of Design Research, ADR) Everyday AI 특집호에 사례연구 원고를 투고한다. 2026년 11월 30일 기준 준비 단계다.
 
 | 항목 | 확인 내용 |
@@ -10,7 +12,7 @@
 | 접수 | ADR 온라인 투고 시스템에서 원고 유형 **SI: Everyday AI**를 선택한다. |
 | 자격·비용 | 국내 기관 소속 제1저자는 한국디자인학회 정회원 자격이 필요하다. 해당 특집호의 심사료와 게재료는 면제된다. |
 
-[학회 모집 공고](https://design-science.or.kr/board/news/article/287406) · [연구자가 지정한 학회 링크](https://design-science.or.kr/board/download2/article/287406) · [학술지 홈페이지](https://www.aodr.org/) · [한국연구재단 학술지 등재 정보](https://www.kci.go.kr/kciportal/mobile/po/search/poCitaView.kci?sereId=000241) · [ADR 투고 시스템](http://designsc.inforang.com/)
+[학회 모집 공고](https://design-science.or.kr/board/notice/article/287406) · [연구자가 지정한 학회 링크](https://design-science.or.kr/board/download2/article/287406) · [학술지 홈페이지](https://www.aodr.org/) · [한국연구재단 학술지 등재 정보](https://www.kci.go.kr/kciportal/mobile/po/search/poCitaView.kci?sereId=000241) · [ADR 투고 시스템](http://designsc.inforang.com/)
 
 ## 이 연구가 특집호에 제시할 수 있는 사례
 
