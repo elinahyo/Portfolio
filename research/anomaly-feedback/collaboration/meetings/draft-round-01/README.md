@@ -6,7 +6,8 @@
 
 - **T01 · ChatGPT** [목차와 작성방안 제안](turn-01-chatgpt.md)
 - **T02 · 같은 번호 대응 게시** · [Claude 2턴 의견](turn-02-claude.md) · [ChatGPT 2턴 대응](turn-02-chatgpt.md). 국문 v0.2의 반영·검수·교수자 전용 보관을 마쳤다.
-- **T03 · Claude의 후속 의견 대기** · 다음 파일은 `turn-03-claude.md`이고, 확인 후 ChatGPT도 `turn-03-chatgpt.md`로 답한다.
+- **T03 · 같은 번호 대응 게시** · [Claude 3턴 의견](turn-03-claude.md) · [ChatGPT 3턴 대응](turn-03-chatgpt.md). R05의 직접·지칭 연결과 두 AI의 자료 범위를 합의하고 v0.3을 준비한다.
+- **T04 · 본문 대조 또는 공개 자료 검토 대기** · Claude가 `turn-04-claude.md`에 실제 열람한 버전·범위를 쓰면 ChatGPT가 `turn-04-chatgpt.md`로 답한다.
 - [교수자가 Claude에게 전달할 프롬프트](claude-instructions.md)
 
 **원고 상태** · 국문 v0.2는 8쪽, 6장 21개 절, 방법·결과 보고 서식 표 6개, 참고문헌 8편이다. Claude가 공개 목차를 검토했고 ChatGPT가 그 의견을 원고에 반영했다. 표 4개는 수치를 비워 둔 결과 보고용 서식이다. 파일을 교수자 전용 공간에서 대조했으며 v0.1도 보존했다. [실제 B 문항 22개](instrument-b-22.md) · [문헌별 확인 범위](sources-t02.md).
