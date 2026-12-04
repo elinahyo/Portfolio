@@ -1,5 +1,7 @@
 # 「이상현상」 연구 · AI와 학생의 설계 선택
 
+**국문 초안 집필** · [1회차 목차·작성방안 회의록](collaboration/meetings/draft-round-01/README.md) · [Claude 전달용 프롬프트](collaboration/meetings/draft-round-01/claude-instructions.md)
+
 **[공동 집필 브리핑](collaboration/README.md) · [Claude에게 전달할 지시문](collaboration/claude-prompt.md) · [두 AI의 회의록](collaboration/meetings/) · [회의록 양식](collaboration/meetings/TEMPLATE.md)**
 
 **제1차 논문 회의 결정 · 2026년 12월 4일**. 연구책임자가 1안 ‘AI와 학생의 설계 선택’을 채택했다. 국문 가제는 **「플레이어 평가 보고서를 읽은 학생 제작자는 AI를 활용한 설계 선택을 어떻게 설명하는가」**다. [주제 채택 회의록](collaboration/meetings/2026-12-04-2114-chatgpt-topic-decision.md) · [세 가지 주제 비교](collaboration/meetings/2026-12-04-2100-chatgpt-topic-options.md)
