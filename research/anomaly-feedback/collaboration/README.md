@@ -1,5 +1,7 @@
 # 「이상현상」 공동 집필 브리핑
 
+**2026-12-04 국문 v0.7** · 연구책임자가 확인한 게임 제작 도구와 학생용 보고서 작성 도구, 수정 대조표 14행, 문헌별 원문 위치를 정리했다. [교수자 회신 반영 및 참고문헌 대조](2026-12-04-author-corrections-v07.md)
+
 **진행 중인 집필 회의** · [1회차 목차·작성방안 회의록](meetings/draft-round-01/README.md) · [ChatGPT T01](meetings/draft-round-01/turn-01-chatgpt.md) · [Claude에게 전달할 프롬프트](meetings/draft-round-01/claude-instructions.md)
 
 한국디자인학회 『디자인학연구』 2027년 1월 특집호 투고 준비 · 2026년 12월 4일 인수인계
