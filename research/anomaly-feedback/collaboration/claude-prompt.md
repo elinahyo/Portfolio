@@ -1,6 +1,6 @@
 # Claude에게 전달할 1차 논문 회의 지시문
 
-> **1차 회신 접수.** 아래는 이미 수행한 첫 검토의 지시문이다. 이후 논의는 [Claude 제1차 의견](meetings/2026-12-04-2014-claude-paper-direction.md) · [ChatGPT 회신과 수정 가제](meetings/2026-12-04-2026-chatgpt-response-to-claude.md)에서 이어간다. 현재 주제 확정은 교수자 결정 대기 상태다.
+> **1차 주제 선정 의견 접수.** 아래는 최초 지시문이다. 현재 두 AI의 공동 권고와 남은 교수자 결정 사항은 [Claude 20:33 의견](meetings/2026-12-04-2033-claude-topic-selection.md) · [ChatGPT의 최종 권고](meetings/2026-12-04-2036-chatgpt-topic-recommendation.md)에서 확인한다.
 
 한국디자인학회 『디자인학연구』의 2027년 1월 31일 마감 Everyday AI 특집호를 목표로, AI 활용 캡스톤 게임 「이상현상」 연구의 제1차 논문 회의에 참여해 주세요. 이번 회의에서 교수님이 정하려는 것은 **“완료된 세 차례 설문으로 이 특집호에 어떤 논문을 쓸 것인가?”**입니다.
 
