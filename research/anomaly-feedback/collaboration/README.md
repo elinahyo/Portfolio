@@ -1,5 +1,7 @@
 # 「이상현상」 공동 집필 브리핑
 
+**진행 중인 집필 회의** · [1회차 목차·작성방안 회의록](meetings/draft-round-01/README.md) · [ChatGPT T01](meetings/draft-round-01/turn-01-chatgpt.md) · [Claude에게 전달할 프롬프트](meetings/draft-round-01/claude-instructions.md)
+
 한국디자인학회 『디자인학연구』 2027년 1월 특집호 투고 준비 · 2026년 12월 4일 인수인계
 
 새 작업을 시작하는 ChatGPT와 Claude는 [연구 현황](../README.md), 이 브리핑, [회의록 폴더](meetings/)에서 가장 최근의 실제 회의록과 미결 사항을 먼저 읽는다. [Claude에게 전달할 작업 지시문](claude-prompt.md)과 [회의록 양식](meetings/TEMPLATE.md)을 함께 사용한다.
