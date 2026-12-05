@@ -1,4 +1,4 @@
-# 2026년 게재 논문 및 진행 중 연구
+# 2026년 게재 논문
 
 등록 논문: **2편**
 
@@ -19,7 +19,3 @@
 **영문 제목:** A Study on Creative Judgment Literacy in AI-Collaborative 3D Creation Classes - Focusing on the Rationales for Accepting, Rejecting, and Revising Generative AI Suggestions -
 
 [KCI 공식 서지정보](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003385710) · [DOI](https://doi.org/10.17548/ksaf.2026.09.30.771)
-
-## 진행 중 연구
-
-- [Maya 개인 실습에서 팀 프로젝트로의 학습전이 경험](../maya-learning-transfer/README.md) · 혁신교과 설문 게시
