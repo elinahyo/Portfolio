@@ -24,7 +24,7 @@
 | 연도 | 구분 |
 |---|---|
 | [2027년](research/2027/README.md) | 진행 중 연구 |
-| [2026년](research/2026/README.md) | 게재 논문 |
+| [2026년](research/2026/README.md) | 게재 논문 · 진행 중 연구 |
 | [2025년](research/2025/README.md) | 게재 논문 |
 | [2024년](research/2024/README.md) | 게재 논문 |
 | [2022년](research/2022/README.md) | 게재 논문 |
@@ -33,3 +33,4 @@
 ### 진행 중 프로젝트
 
 - [AI 활용 캡스톤 게임 「이상현상」](research/anomaly-feedback/) · 플레이어 피드백을 접한 제작자의 자기평가를 연구한다. 설문 문항, 분석 기록표와 『디자인학연구』 특집호 투고 자료를 모았다.
+- [Maya 개인 실습에서 팀 프로젝트로의 학습전이 경험](research/maya-learning-transfer/) · 2026학년도 2학기 혁신교과 설문 및 분석 기록.
